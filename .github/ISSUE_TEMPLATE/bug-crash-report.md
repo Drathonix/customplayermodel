@@ -21,7 +21,7 @@ If applicable, add screenshots to help explain your problem.
 
 **Versions**
 Game Version 1.22.7
-Mod Version 1.13.2
+Mod Version 0.4.1
 
 **Crash Report or Logs**
 If this is a crash please provide a crash report.
